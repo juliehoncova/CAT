@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" role="img" aria-label="Cute penguin illustration">
+  <rect width="800" height="520" fill="#e8f7ff"/>
+  <circle cx="400" cy="140" r="62" fill="#f7a4b8"/>
+  <rect x="200" y="150" width="400" height="240" rx="120" fill="#1f2430"/>
+  <rect x="240" y="190" width="320" height="180" rx="90" fill="#ffffff"/>
+  <ellipse cx="320" cy="250" rx="38" ry="48" fill="#1f2430"/>
+  <ellipse cx="480" cy="250" rx="38" ry="48" fill="#1f2430"/>
+  <circle cx="320" cy="250" r="10" fill="#ffffff"/>
+  <circle cx="480" cy="250" r="10" fill="#ffffff"/>
+  <ellipse cx="400" cy="315" rx="62" ry="22" fill="#f59e0b"/>
+  <path d="M365 315h70l-18 34h-34z" fill="#f97316"/>
+  <path d="M300 340h200l-20 48h-160z" fill="#2b6cb0"/>
+  <path d="M300 336c18 12 48 18 100 18s82-6 100-18" stroke="#1f2430" stroke-width="10" stroke-linecap="round" fill="none"/>
+  <path d="M245 190h310l-26 48H270z" fill="#0f172a"/>
+  <path d="M330 120h140l18 34H312z" fill="#fbbf24"/>
+  <rect x="352" y="90" width="96" height="34" rx="17" fill="#0f172a"/>
+  <path d="M345 110c0-32 24-58 55-58 30 0 54 26 54 58" fill="#f8fafc"/>
+  <path d="M300 388c18 12 46 18 100 18s82-6 100-18" stroke="#0f172a" stroke-width="8" stroke-linecap="round" fill="none" opacity="0.6"/>
+</svg>

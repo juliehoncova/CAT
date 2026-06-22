@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" role="img" aria-label="Sunny penguin illustration">
+  <rect width="800" height="520" fill="#fff7d6"/>
+  <circle cx="130" cy="90" r="48" fill="#fbbf24"/>
+  <circle cx="670" cy="95" r="30" fill="#fde68a"/>
+  <path d="M170 330c0-94 78-170 174-170h120c96 0 174 76 174 170v30H170z" fill="#111827"/>
+  <path d="M220 220h360l-32 110H252z" fill="#f8fafc"/>
+  <ellipse cx="300" cy="285" rx="58" ry="68" fill="#111827"/>
+  <ellipse cx="500" cy="285" rx="58" ry="68" fill="#111827"/>
+  <circle cx="300" cy="285" r="12" fill="#ffffff"/>
+  <circle cx="500" cy="285" r="12" fill="#ffffff"/>
+  <circle cx="300" cy="285" r="5" fill="#111827"/>
+  <circle cx="500" cy="285" r="5" fill="#111827"/>
+  <path d="M350 360h100l-16 50H366z" fill="#f97316"/>
+  <path d="M350 150h100l18 36H332z" fill="#f59e0b"/>
+  <path d="M270 180h260c18 0 32 14 32 32v18H238v-18c0-18 14-32 32-32z" fill="#0f172a"/>
+  <path d="M320 420h160c0 18-14 32-32 32H352c-18 0-32-14-32-32z" fill="#86efac"/>
+</svg>

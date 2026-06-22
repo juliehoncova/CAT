@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" role="img" aria-label="Winter penguin illustration">
+  <rect width="800" height="520" fill="#eef9ff"/>
+  <circle cx="400" cy="95" r="54" fill="#f5d0fe"/>
+  <path d="M180 300c0-112 88-204 220-204s220 92 220 204v50H180z" fill="#0f172a"/>
+  <path d="M220 320h360v80c0 54-48 98-108 98H328c-60 0-108-44-108-98z" fill="#f8fafc"/>
+  <ellipse cx="300" cy="270" rx="50" ry="58" fill="#0f172a"/>
+  <ellipse cx="500" cy="270" rx="50" ry="58" fill="#0f172a"/>
+  <circle cx="300" cy="270" r="14" fill="#ffffff"/>
+  <circle cx="500" cy="270" r="14" fill="#ffffff"/>
+  <circle cx="300" cy="270" r="5" fill="#0f172a"/>
+  <circle cx="500" cy="270" r="5" fill="#0f172a"/>
+  <path d="M332 360h136l-16 56H348z" fill="#f97316"/>
+  <rect x="330" y="210" width="140" height="24" rx="12" fill="#f8fafc"/>
+  <path d="M308 200h184l18 38H290z" fill="#fbbf24"/>
+  <rect x="300" y="120" width="200" height="26" rx="13" fill="#1f2937"/>
+  <path d="M280 430h240c0 20-18 36-40 36H320c-22 0-40-16-40-36z" fill="#bfdbfe"/>
+</svg>
