@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fortune from the Penguin</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app-shell">
+    <section class="fortune-card">
+      <h1>Fortune from the Penguin</h1>
+      <div class="penguin-scene">
+        <div class="speech-bubble" id="speechBubble">Click the penguin to hear your fortune.</div>
+        <div class="image-panel">
+          <img id="fortuneImage" src="https://images.unsplash.com/photo-1546182990-dffeafbe841d?auto=format&fit=crop&w=800&q=80" alt="Penguin illustration" />
+        </div>
+        <button class="penguin-button" id="fortuneButton" aria-label="Tell the fortune">
+          <span class="penguin-emoji">🐧</span>
+        </button>
+
+        <div class="question-panel">
+          <label for="questionInput">Ask your question:</label>
+          <textarea id="questionInput" rows="2" placeholder="Write your question in Czech or English..."></textarea>
+          <button id="askButton">Ask the penguin</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
