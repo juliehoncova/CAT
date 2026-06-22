@@ -116,47 +116,7 @@ body {
   filter: drop-shadow(0 3px 3px rgba(0, 0, 0, 0.12));
 }
 
-.question-panel {
-  width: min(100%, 360px);
-  background: var(--input-bg);
-  border: 2px solid var(--input-border);
-  border-radius: 16px;
-  padding: 0.7rem;
-  display: flex;
-  flex-direction: column;
-  gap: 0.45rem;
-  align-self: center;
-}
 
-.question-panel label {
-  font-weight: 600;
-  text-align: left;
-  font-size: 0.95rem;
-}
-
-.question-panel textarea {
-  width: 100%;
-  resize: vertical;
-  border: 1px solid #9fb4ff;
-  border-radius: 10px;
-  padding: 0.65rem;
-  font: inherit;
-  color: var(--text);
-  background: #f7faff;
-  min-height: 70px;
-}
-
-.question-panel button {
-  align-self: flex-end;
-  border: none;
-  background: linear-gradient(180deg, #9eb7ff, #6c84ff);
-  color: white;
-  font: inherit;
-  font-weight: 600;
-  padding: 0.6rem 0.9rem;
-  border-radius: 999px;
-  cursor: pointer;
-}
 
 .penguin-button {
   appearance: none;
